@@ -6,25 +6,73 @@
 <meta name="robots" content="noindex,nofollow">
 <title>『光のバトン』歌詞写真集 購入特典 | SMIRE</title>
 <style>
-:root{--ink:#4a3520;--accent:#a86a2c;--bg:#fdf6ea;--card:#fffdf8}
-*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;background:var(--bg);color:var(--ink);line-height:1.9}
-header{padding:64px 20px 32px;text-align:center;background:linear-gradient(180deg,#f7e3c2,#fdf6ea)}
-h1{font-size:2rem;letter-spacing:.15em;margin:.2em 0}h2{font-size:1.3rem;letter-spacing:.1em;border-bottom:2px solid #e8cf9f;padding-bottom:.3em}
-main{max-width:760px;margin:0 auto;padding:0 20px 80px}
-section{background:var(--card);border:1px solid #ecd9b4;border-radius:16px;padding:24px;margin:24px 0;box-shadow:0 4px 18px rgba(168,106,44,.08)}
-img.wall{width:100%;max-width:320px;border-radius:12px;display:block;margin:12px auto}
-img.card{width:100%;border-radius:12px}
-a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:10px 26px;border-radius:999px;margin:8px 4px}
-.center{text-align:center}.small{font-size:.85rem;color:#8a7156}
-ul.links{list-style:none;padding:0}ul.links li{margin:.6em 0}
+:root{--ink:#4a3520;--accent:#a86a2c;--accent-d:#8a5520;--bg:#fdf6ea;--card:#fffdf8;--line:#ecd9b4;--muted:#8a7156}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;background:var(--bg);color:var(--ink);line-height:1.9}
+header{padding:64px 20px 36px;text-align:center;background:linear-gradient(180deg,#f7e3c2,#fdf6ea)}
+header .kicker{letter-spacing:.35em;font-size:.8rem;color:var(--accent-d);margin:0}
+h1{font-size:2.1rem;letter-spacing:.18em;margin:.25em 0 .1em}
+header .sub{margin:.2em 0}
+header .badge{display:inline-block;margin-top:14px;padding:6px 22px;border:1px solid var(--accent);border-radius:999px;color:var(--accent-d);letter-spacing:.2em;font-size:.85rem;background:rgba(255,253,248,.7)}
+main{max-width:760px;margin:0 auto;padding:0 16px 80px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;margin:22px 0;box-shadow:0 4px 18px rgba(168,106,44,.08)}
+h2{font-size:1.25rem;letter-spacing:.08em;border-bottom:2px solid #e8cf9f;padding-bottom:.35em;margin-top:0}
+.center{text-align:center}.small{font-size:.85rem;color:var(--muted)}
+img.card{width:100%;max-width:420px;border-radius:14px;display:block;margin:16px auto 4px}
+
+/* 統一ボタン */
+a.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45em;background:var(--accent);color:#fff;text-decoration:none;
+  padding:11px 18px;border-radius:999px;font-size:.92rem;line-height:1.4;letter-spacing:.05em;
+  box-shadow:0 3px 10px rgba(168,106,44,.28);transition:background .2s,transform .15s}
+a.btn:hover{background:var(--accent-d)}
+a.btn:active{transform:scale(.98)}
+a.btn.wide{width:min(340px,100%)}
+
+/* 壁紙グリッド */
+.walls{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.wall-item{text-align:center}
+.wall-item img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block;box-shadow:0 4px 14px rgba(74,53,32,.16)}
+.wall-item .name{margin:.55em 0 .45em;font-size:.92rem;line-height:1.5;min-height:2.8em;display:flex;align-items:center;justify-content:center}
+.wall-item a.btn{width:100%;padding:10px 6px;font-size:.85rem}
+@media(max-width:520px){.walls{gap:9px}.wall-item .name{font-size:.8rem}.wall-item a.btn{font-size:.76rem}}
+
+/* 音声 */
+.voice{text-align:center}
+.voice audio{width:min(420px,100%);margin:8px auto 14px;display:block}
+
+/* 楽曲リスト */
+.tracks{list-style:none;margin:18px 0 6px;padding:0;display:grid;gap:10px}
+.track{display:flex;align-items:center;gap:14px;background:#fffaf0;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.track img{width:64px;height:64px;border-radius:10px;object-fit:cover;flex:0 0 64px;box-shadow:0 2px 8px rgba(74,53,32,.18)}
+.track .meta{flex:1 1 auto;min-width:0}
+.track .no{font-size:.72rem;letter-spacing:.25em;color:var(--accent-d);line-height:1.4}
+.track .title{font-size:1rem;line-height:1.45;overflow-wrap:anywhere}
+.track .ver{font-size:.78rem;color:var(--muted)}
+.track a.btn{flex:0 0 128px;width:128px;padding:11px 0}
+@media(max-width:520px){
+  .track{gap:11px;padding:9px 10px}
+  .track img{width:56px;height:56px;flex-basis:56px}
+  .track .title{font-size:.93rem}
+  .track a.btn{flex-basis:104px;width:104px;font-size:.85rem}
+}
+
+/* リンクグリッド */
+.linkgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.linkgrid a.btn{width:100%;min-height:56px;padding:10px 12px;text-align:center}
+.linkgrid .full{grid-column:1/-1}
+.linkgrid .lbl{display:block;font-size:.72rem;letter-spacing:.22em;opacity:.85;line-height:1.5}
+.linkgrid .val{display:block;font-size:.95rem;line-height:1.5}
+@media(max-width:520px){.linkgrid{gap:9px}.linkgrid .val{font-size:.88rem}}
+footer{text-align:center;padding:8px 20px 56px;color:var(--muted)}
+footer .sign{font-size:1.15rem;letter-spacing:.3em;color:var(--ink)}
 </style>
 </head>
 <body>
 <header>
-<p>SMIRE 歌詞写真集</p>
+<p class="kicker">SMIRE 歌詞写真集</p>
 <h1>光のバトン</h1>
-<p>〜ありがとうの光を、そっとあなたへ〜</p>
-<p><strong>購入特典ページ</strong></p>
+<p class="sub">〜ありがとうの光を、そっとあなたへ〜</p>
+<span class="badge">購入特典ページ</span>
 </header>
 <main>
 <section>
@@ -33,71 +81,76 @@ ul.links{list-style:none;padding:0}ul.links li{margin:.6em 0}
 <p>この本は、バラードアルバム『光のバトン』全12曲の世界を、72枚の写真と歌詞の言葉で届ける一冊です。受け取った優しさを次へ渡す「光のバトン」が、あなたの毎日にそっと寄り添えますように。</p>
 <p>特典として、本書には収録していない未公開カットの壁紙、メッセージカード、ありがとう音声、そしてアルバム『光のバトン』全12曲のダウンロードを用意しました。どうぞ受け取ってくださいね。</p>
 <img class="card" src="assets/message_card.jpg" alt="SMIREからのメッセージカード">
-<p class="center"><a class="btn" href="assets/message_card.jpg" download>メッセージカードを保存</a></p>
+<p class="center"><a class="btn wide" href="assets/message_card.jpg" download>メッセージカードを保存</a></p>
 </section>
 
 <section>
 <h2>特典1：スマホ壁紙（3種）</h2>
 <p>本書72枚には入っていない未公開カットと、言葉の壁紙です。長押し、またはボタンから保存できます。</p>
-<h3 class="center">言葉の壁紙</h3>
-<img class="wall" src="assets/wallpaper_quote_1080x1920.jpg" alt="ありがとうの光を、そっとあなたへ 言葉の壁紙">
-<p class="center"><a class="btn" href="assets/wallpaper_quote_1080x1920.jpg" download>壁紙を保存（1080×1920）</a></p>
-<h3 class="center">夜の街明かり</h3>
-<img class="wall" src="assets/wallpaper_night_1080x1920.jpg" alt="夜の街明かりを背に立つSMIREの壁紙">
-<p class="center"><a class="btn" href="assets/wallpaper_night_1080x1920.jpg" download>壁紙を保存（1080×1920）</a></p>
-<h3 class="center">川面の夕陽（文字なし）</h3>
-<img class="wall" src="assets/wallpaper_river_clean_1080x1920.jpg" alt="川面の夕陽とSMIREの壁紙">
-<p class="center"><a class="btn" href="assets/wallpaper_river_clean_1080x1920.jpg" download>壁紙を保存（1080×1920）</a></p>
-<p class="small">※個人の範囲でお楽しみください。再配布・商用利用はご遠慮ください。</p>
+<div class="walls">
+<div class="wall-item">
+<img src="assets/wallpaper_quote_1080x1920.jpg" alt="ありがとうの光を、そっとあなたへ 言葉の壁紙">
+<p class="name">言葉の壁紙</p>
+<a class="btn" href="assets/wallpaper_quote_1080x1920.jpg" download>壁紙を保存</a>
+</div>
+<div class="wall-item">
+<img src="assets/wallpaper_night_1080x1920.jpg" alt="夜の街明かりを背に立つSMIREの壁紙">
+<p class="name">夜の街明かり</p>
+<a class="btn" href="assets/wallpaper_night_1080x1920.jpg" download>壁紙を保存</a>
+</div>
+<div class="wall-item">
+<img src="assets/wallpaper_river_clean_1080x1920.jpg" alt="川面の夕陽とSMIREの壁紙">
+<p class="name">川面の夕陽（文字なし）</p>
+<a class="btn" href="assets/wallpaper_river_clean_1080x1920.jpg" download>壁紙を保存</a>
+</div>
+</div>
+<p class="small center">壁紙はすべて1080×1920です。※個人の範囲でお楽しみください。再配布・商用利用はご遠慮ください。</p>
 </section>
 
-<section>
+<section class="voice">
 <h2>特典2：ありがとう音声</h2>
 <p>SMIREの声で、感謝の気持ちを届けます。</p>
-<p class="center"><audio controls src="assets/thanks_voice.mp3"></audio></p>
-<p class="center"><a class="btn" href="assets/thanks_voice.mp3" download>ありがとう音声を聴く／保存</a></p>
+<audio controls src="assets/thanks_voice.mp3"></audio>
+<a class="btn wide" href="assets/thanks_voice.mp3" download>ありがとう音声を保存</a>
 </section>
 
 <section>
 <h2>特典3：アルバム『光のバトン』全12曲ダウンロード</h2>
 <p>写真集の世界のもとになったバラードアルバム『光のバトン』全12曲を、ダウンロードでお届けします。曲を聴きながら、写真集のページをめくってみてくださいね。</p>
-<!-- 全12曲MP3（320kbps、ジャケット・タグ埋め込み済み）を assets/album/ に配置済み -->
-<ol>
-<li>琥珀色の恋　<a href="assets/album/01_琥珀色の恋.mp3" download>ダウンロード</a></li>
-<li>琥珀色の空を追いかけて　<a href="assets/album/02_琥珀色の空を追いかけて.mp3" download>ダウンロード</a></li>
-<li>キミを想うほどに　<a href="assets/album/03_キミを想うほどに.mp3" download>ダウンロード</a></li>
-<li>ないものねだり (リニューアルVer.)　<a href="assets/album/04_ないものねだり.mp3" download>ダウンロード</a></li>
-<li>あの頃より、少しだけ　<a href="assets/album/05_あの頃より、少しだけ.mp3" download>ダウンロード</a></li>
-<li>ここにいるだけで (リニューアルVer.)　<a href="assets/album/06_ここにいるだけで.mp3" download>ダウンロード</a></li>
-<li>あなたがいてくれたから　<a href="assets/album/07_あなたがいてくれたから.mp3" download>ダウンロード</a></li>
-<li>バトン　<a href="assets/album/08_バトン.mp3" download>ダウンロード</a></li>
-<li>しあわせの輪郭　<a href="assets/album/09_しあわせの輪郭.mp3" download>ダウンロード</a></li>
-<li>雨音のアリア (リニューアルVer.)　<a href="assets/album/10_雨音のアリア.mp3" download>ダウンロード</a></li>
-<li>最後の光が消えるまで (リニューアルVer.)　<a href="assets/album/11_最後の光が消えるまで.mp3" download>ダウンロード</a></li>
-<li>羽ばたく君へ (リニューアルVer.)　<a href="assets/album/12_羽ばたく君へ.mp3" download>ダウンロード</a></li>
+<ol class="tracks">
+<li class="track"><img src="assets/jackets/01.jpg" alt="琥珀色の恋 ジャケット写真"><div class="meta"><div class="no">TRACK 01</div><div class="title">琥珀色の恋</div></div><a class="btn" href="assets/album/01_琥珀色の恋.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/02.jpg" alt="琥珀色の空を追いかけて ジャケット写真"><div class="meta"><div class="no">TRACK 02</div><div class="title">琥珀色の空を追いかけて</div></div><a class="btn" href="assets/album/02_琥珀色の空を追いかけて.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/03.jpg" alt="キミを想うほどに ジャケット写真"><div class="meta"><div class="no">TRACK 03</div><div class="title">キミを想うほどに</div></div><a class="btn" href="assets/album/03_キミを想うほどに.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/04.jpg" alt="ないものねだり ジャケット写真"><div class="meta"><div class="no">TRACK 04</div><div class="title">ないものねだり <span class="ver">(リニューアルVer.)</span></div></div><a class="btn" href="assets/album/04_ないものねだり.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/05.jpg" alt="あの頃より、少しだけ ジャケット写真"><div class="meta"><div class="no">TRACK 05</div><div class="title">あの頃より、少しだけ</div></div><a class="btn" href="assets/album/05_あの頃より、少しだけ.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/06.jpg" alt="ここにいるだけで ジャケット写真"><div class="meta"><div class="no">TRACK 06</div><div class="title">ここにいるだけで <span class="ver">(リニューアルVer.)</span></div></div><a class="btn" href="assets/album/06_ここにいるだけで.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/07.jpg" alt="あなたがいてくれたから ジャケット写真"><div class="meta"><div class="no">TRACK 07</div><div class="title">あなたがいてくれたから</div></div><a class="btn" href="assets/album/07_あなたがいてくれたから.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/08.jpg" alt="バトン ジャケット写真"><div class="meta"><div class="no">TRACK 08</div><div class="title">バトン</div></div><a class="btn" href="assets/album/08_バトン.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/09.jpg" alt="しあわせの輪郭 ジャケット写真"><div class="meta"><div class="no">TRACK 09</div><div class="title">しあわせの輪郭</div></div><a class="btn" href="assets/album/09_しあわせの輪郭.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/10.jpg" alt="雨音のアリア ジャケット写真"><div class="meta"><div class="no">TRACK 10</div><div class="title">雨音のアリア <span class="ver">(リニューアルVer.)</span></div></div><a class="btn" href="assets/album/10_雨音のアリア.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/11.jpg" alt="最後の光が消えるまで ジャケット写真"><div class="meta"><div class="no">TRACK 11</div><div class="title">最後の光が消えるまで <span class="ver">(リニューアルVer.)</span></div></div><a class="btn" href="assets/album/11_最後の光が消えるまで.mp3" download>ダウンロード</a></li>
+<li class="track"><img src="assets/jackets/12.jpg" alt="羽ばたく君へ ジャケット写真"><div class="meta"><div class="no">TRACK 12</div><div class="title">羽ばたく君へ <span class="ver">(リニューアルVer.)</span></div></div><a class="btn" href="assets/album/12_羽ばたく君へ.mp3" download>ダウンロード</a></li>
 </ol>
-<p class="small">※個人の範囲でお楽しみください。再配布・商用利用はご遠慮ください。</p>
-</section>
-
-<section>
-<h2>曲と一緒にめくる</h2>
-<p>アルバム『光のバトン』全12曲：琥珀色の恋／琥珀色の空を追いかけて／キミを想うほどに／ないものねだり／あの頃より、少しだけ／ここにいるだけで／あなたがいてくれたから／バトン／しあわせの輪郭／雨音のアリア／最後の光が消えるまで／羽ばたく君へ</p>
-<p>配信・動画へのリンクは、公式リンク集からどうぞ。</p>
-<p class="center"><a class="btn" href="https://lit.link/smile_smr02">SMIRE公式リンク集（lit.link）</a></p>
+<p class="small center">※個人の範囲でお楽しみください。再配布・商用利用はご遠慮ください。</p>
 </section>
 
 <section>
 <h2>SMIREとつながる</h2>
-<ul class="links">
-<li>TikTok：<a href="https://www.tiktok.com/@smile_smr02">@smile_smr02</a>／ダンス <a href="https://www.tiktok.com/@smire_dance">@smire_dance</a></li>
-<li>Instagram：<a href="https://www.instagram.com/smile_smr02/">@smile_smr02</a></li>
-<li>X：<a href="https://x.com/smile_smr02">@smile_smr02</a></li>
-<li>note（すみれパンダ）：<a href="https://note.com/smire_panda">note.com/smire_panda</a></li>
-<li>公式グッズ（BOOTH）：<a href="https://smile-smr02.booth.pm/">SMIRE公式グッズ</a></li>
-</ul>
-<p>あなたの笑顔が、また誰かへの光になりますように。これからもよろしくね。</p>
-<p class="center">SMIRE</p>
+<p>配信・動画へのリンクは公式リンク集からどうぞ。各SNSでも、歌と笑顔を届けています。</p>
+<div class="linkgrid">
+<a class="btn full" href="https://lit.link/smile_smr02"><span><span class="lbl">公式リンク集</span><span class="val">lit.link/smile_smr02</span></span></a>
+<a class="btn" href="https://www.tiktok.com/@smile_smr02"><span><span class="lbl">TikTok</span><span class="val">@smile_smr02</span></span></a>
+<a class="btn" href="https://www.tiktok.com/@smire_dance"><span><span class="lbl">TikTok ダンス</span><span class="val">@smire_dance</span></span></a>
+<a class="btn" href="https://www.instagram.com/smile_smr02/"><span><span class="lbl">Instagram</span><span class="val">@smile_smr02</span></span></a>
+<a class="btn" href="https://x.com/smile_smr02"><span><span class="lbl">X</span><span class="val">@smile_smr02</span></span></a>
+<a class="btn" href="https://note.com/smire_panda"><span><span class="lbl">note（すみれパンダ）</span><span class="val">note.com/smire_panda</span></span></a>
+<a class="btn" href="https://smile-smr02.booth.pm/"><span><span class="lbl">公式グッズ（BOOTH）</span><span class="val">SMIRE公式グッズ</span></span></a>
+</div>
 </section>
 </main>
+<footer>
+<p>あなたの笑顔が、また誰かへの光になりますように。これからもよろしくね。</p>
+<p class="sign">SMIRE</p>
+</footer>
 </body>
 </html>
